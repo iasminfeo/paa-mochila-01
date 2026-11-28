@@ -2,7 +2,7 @@
 
 Trabalho de Projeto e Análise de Algoritmos (PUC Minas, 2026/2), Prof. Silvio Jamil F. Guimarães.
 
-**Grupo:** Iasmin Oliveira, Caua Costa, Felipe Unsonst, Davi Bernardes e Felipe Quites.
+**Grupo:** Iasmin Oliveira, Caua Costa, Felipe Unsonst, Davi Bernardes, Felipe Quites, Arthur Camargo e Daniel Matos.
 
 Um caminhão com capacidade `W` deve transportar o subconjunto de `N` caixas, cada
 uma com peso `w_i` e frete `v_i`, que maximiza o frete total. Duas abordagens

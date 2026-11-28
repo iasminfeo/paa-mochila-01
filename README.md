@@ -59,6 +59,12 @@ geradas com sementes fixas de 1 a 10, e todo valor declarado ótimo é conferido
 programação dinâmica. Os tempos variam com a máquina. As contagens de nós das
 execuções concluídas são determinísticas.
 
+## Relatório
+
+`relatorio/` contém `main.tex` e `refs.bib`. Para compilar, coloque-os junto dos
+arquivos do template da JBCS (`sbc2023.cls`, `apalike-sol.bst` e demais arquivos
+de estilo e fonte) e use XeLaTeX ou LuaLaTeX.
+
 ## Estrutura
 
 | Pasta           | Conteúdo                                          |
